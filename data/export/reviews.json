@@ -1,0 +1,906 @@
+{
+  "source": "ctrip",
+  "sentiment_distribution": [
+    {
+      "name": "积极",
+      "value": 8070
+    },
+    {
+      "name": "中性",
+      "value": 2197
+    },
+    {
+      "name": "消极",
+      "value": 600
+    }
+  ],
+  "keyword_cloud": [
+    {
+      "name": "瀑布",
+      "value": 5901
+    },
+    {
+      "name": "古镇",
+      "value": 3190
+    },
+    {
+      "name": "七孔",
+      "value": 3096
+    },
+    {
+      "name": "景点",
+      "value": 2644
+    },
+    {
+      "name": "黄果树",
+      "value": 2346
+    },
+    {
+      "name": "景色",
+      "value": 2276
+    },
+    {
+      "name": "苗寨",
+      "value": 2033
+    },
+    {
+      "name": "梵净山",
+      "value": 1730
+    },
+    {
+      "name": "没有",
+      "value": 1667
+    },
+    {
+      "name": "金顶",
+      "value": 1621
+    },
+    {
+      "name": "时间",
+      "value": 1517
+    },
+    {
+      "name": "地方",
+      "value": 1503
+    },
+    {
+      "name": "小时",
+      "value": 1483
+    },
+    {
+      "name": "青岩",
+      "value": 1450
+    },
+    {
+      "name": "门票",
+      "value": 1357
+    },
+    {
+      "name": "排队",
+      "value": 1283
+    },
+    {
+      "name": "建议",
+      "value": 1153
+    },
+    {
+      "name": "特别",
+      "value": 1122
+    },
+    {
+      "name": "天星桥",
+      "value": 1078
+    },
+    {
+      "name": "观光车",
+      "value": 1071
+    },
+    {
+      "name": "方便",
+      "value": 1050
+    },
+    {
+      "name": "游客",
+      "value": 1048
+    },
+    {
+      "name": "还有",
+      "value": 1032
+    },
+    {
+      "name": "苗族",
+      "value": 1004
+    }
+  ],
+  "topic_summary": [
+    {
+      "topic": "自然风光",
+      "mentions": 3288,
+      "avg_sentiment": 1.901,
+      "keywords": [
+        "瀑布",
+        "古城",
+        "山顶"
+      ],
+      "insight": "自然风光在评论中出现 3288 次，是游客关注度较高的体验维度。"
+    },
+    {
+      "topic": "文化体验",
+      "mentions": 2277,
+      "avg_sentiment": 1.606,
+      "keywords": [
+        "古镇",
+        "苗族",
+        "夜景"
+      ],
+      "insight": "文化体验在评论中出现 2277 次，是游客关注度较高的体验维度。"
+    },
+    {
+      "topic": "交通组织",
+      "mentions": 1633,
+      "avg_sentiment": 0.791,
+      "keywords": [
+        "排队",
+        "索道",
+        "缆车"
+      ],
+      "insight": "交通组织在评论中出现 1633 次，是游客关注度较高的体验维度。"
+    },
+    {
+      "topic": "住宿餐饮",
+      "mentions": 838,
+      "avg_sentiment": 1.923,
+      "keywords": [
+        "酒店",
+        "民宿",
+        "小吃"
+      ],
+      "insight": "住宿餐饮在评论中出现 838 次，是游客关注度较高的体验维度。"
+    },
+    {
+      "topic": "亲子休闲",
+      "mentions": 346,
+      "avg_sentiment": 1.897,
+      "keywords": [
+        "拍照",
+        "漂流",
+        "亲子"
+      ],
+      "insight": "亲子休闲在评论中出现 346 次，是游客关注度较高的体验维度。"
+    }
+  ],
+  "scenic_sentiment_rank": [
+    {
+      "scenic_name": "黄果树瀑布",
+      "city": "安顺市",
+      "review_count": 1998,
+      "avg_rating": 4.85,
+      "avg_sentiment": 1.957,
+      "positive_ratio": 0.794
+    },
+    {
+      "scenic_name": "荔波小七孔",
+      "city": "黔南州",
+      "review_count": 1998,
+      "avg_rating": 4.89,
+      "avg_sentiment": 1.931,
+      "positive_ratio": 0.855
+    },
+    {
+      "scenic_name": "西江千户苗寨",
+      "city": "黔东南州",
+      "review_count": 1999,
+      "avg_rating": 4.59,
+      "avg_sentiment": 1.602,
+      "positive_ratio": 0.691
+    },
+    {
+      "scenic_name": "青岩古镇",
+      "city": "贵阳市",
+      "review_count": 1997,
+      "avg_rating": 4.62,
+      "avg_sentiment": 1.573,
+      "positive_ratio": 0.724
+    },
+    {
+      "scenic_name": "镇远古城",
+      "city": "黔东南州",
+      "review_count": 876,
+      "avg_rating": 4.45,
+      "avg_sentiment": 1.368,
+      "positive_ratio": 0.702
+    },
+    {
+      "scenic_name": "梵净山",
+      "city": "铜仁市",
+      "review_count": 1999,
+      "avg_rating": 4.76,
+      "avg_sentiment": 1.166,
+      "positive_ratio": 0.666
+    }
+  ],
+  "city_breakdown": [
+    {
+      "city": "安顺市",
+      "review_count": 1998,
+      "sentiment_distribution": [
+        {
+          "name": "积极",
+          "value": 1586
+        },
+        {
+          "name": "中性",
+          "value": 339
+        },
+        {
+          "name": "消极",
+          "value": 73
+        }
+      ],
+      "keyword_cloud": [
+        {
+          "name": "瀑布",
+          "value": 4591
+        },
+        {
+          "name": "黄果树",
+          "value": 2179
+        },
+        {
+          "name": "天星桥",
+          "value": 1072
+        },
+        {
+          "name": "景点",
+          "value": 890
+        },
+        {
+          "name": "陡坡",
+          "value": 839
+        },
+        {
+          "name": "水帘洞",
+          "value": 648
+        },
+        {
+          "name": "壮观",
+          "value": 520
+        },
+        {
+          "name": "时间",
+          "value": 494
+        },
+        {
+          "name": "小时",
+          "value": 461
+        },
+        {
+          "name": "景色",
+          "value": 400
+        },
+        {
+          "name": "三个",
+          "value": 394
+        },
+        {
+          "name": "没有",
+          "value": 370
+        }
+      ],
+      "topic_summary": [
+        {
+          "topic": "自然风光",
+          "mentions": 1525,
+          "avg_sentiment": 2.029,
+          "keywords": [
+            "瀑布",
+            "峡谷",
+            "山顶"
+          ],
+          "insight": "自然风光在评论中出现 1525 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "交通组织",
+          "mentions": 154,
+          "avg_sentiment": 0.909,
+          "keywords": [
+            "排队",
+            "交通",
+            "索道"
+          ],
+          "insight": "交通组织在评论中出现 154 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "住宿餐饮",
+          "mentions": 47,
+          "avg_sentiment": 2.24,
+          "keywords": [
+            "酒店",
+            "价格",
+            "民宿"
+          ],
+          "insight": "住宿餐饮在评论中出现 47 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "亲子休闲",
+          "mentions": 23,
+          "avg_sentiment": 1.687,
+          "keywords": [
+            "拍照",
+            "漂流"
+          ],
+          "insight": "亲子休闲在评论中出现 23 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "文化体验",
+          "mentions": 16,
+          "avg_sentiment": 3.075,
+          "keywords": [
+            "表演",
+            "讲解",
+            "夜景"
+          ],
+          "insight": "文化体验在评论中出现 16 次，是游客关注度较高的体验维度。"
+        }
+      ],
+      "scenic_sentiment_rank": [
+        {
+          "scenic_name": "黄果树瀑布",
+          "city": "安顺市",
+          "review_count": 1998,
+          "avg_rating": 4.85,
+          "avg_sentiment": 1.957,
+          "positive_ratio": 0.794
+        }
+      ]
+    },
+    {
+      "city": "贵阳市",
+      "review_count": 1997,
+      "sentiment_distribution": [
+        {
+          "name": "积极",
+          "value": 1446
+        },
+        {
+          "name": "中性",
+          "value": 478
+        },
+        {
+          "name": "消极",
+          "value": 73
+        }
+      ],
+      "keyword_cloud": [
+        {
+          "name": "古镇",
+          "value": 2494
+        },
+        {
+          "name": "青岩",
+          "value": 1437
+        },
+        {
+          "name": "历史",
+          "value": 403
+        },
+        {
+          "name": "贵阳",
+          "value": 337
+        },
+        {
+          "name": "特色",
+          "value": 328
+        },
+        {
+          "name": "猪脚",
+          "value": 304
+        },
+        {
+          "name": "地方",
+          "value": 292
+        },
+        {
+          "name": "景点",
+          "value": 285
+        },
+        {
+          "name": "门票",
+          "value": 281
+        },
+        {
+          "name": "里面",
+          "value": 277
+        },
+        {
+          "name": "小吃",
+          "value": 266
+        },
+        {
+          "name": "城墙",
+          "value": 266
+        }
+      ],
+      "topic_summary": [
+        {
+          "topic": "文化体验",
+          "mentions": 1095,
+          "avg_sentiment": 1.485,
+          "keywords": [
+            "古镇",
+            "氛围",
+            "苗族"
+          ],
+          "insight": "文化体验在评论中出现 1095 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "住宿餐饮",
+          "mentions": 231,
+          "avg_sentiment": 2.013,
+          "keywords": [
+            "小吃",
+            "价格",
+            "冰粉"
+          ],
+          "insight": "住宿餐饮在评论中出现 231 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "自然风光",
+          "mentions": 102,
+          "avg_sentiment": 1.497,
+          "keywords": [
+            "古城",
+            "瀑布",
+            "山顶"
+          ],
+          "insight": "自然风光在评论中出现 102 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "交通组织",
+          "mentions": 75,
+          "avg_sentiment": 1.439,
+          "keywords": [
+            "交通",
+            "停车",
+            "自驾"
+          ],
+          "insight": "交通组织在评论中出现 75 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "亲子休闲",
+          "mentions": 39,
+          "avg_sentiment": 1.767,
+          "keywords": [
+            "拍照",
+            "亲子",
+            "散步"
+          ],
+          "insight": "亲子休闲在评论中出现 39 次，是游客关注度较高的体验维度。"
+        }
+      ],
+      "scenic_sentiment_rank": [
+        {
+          "scenic_name": "青岩古镇",
+          "city": "贵阳市",
+          "review_count": 1997,
+          "avg_rating": 4.62,
+          "avg_sentiment": 1.573,
+          "positive_ratio": 0.724
+        }
+      ]
+    },
+    {
+      "city": "铜仁市",
+      "review_count": 1999,
+      "sentiment_distribution": [
+        {
+          "name": "积极",
+          "value": 1332
+        },
+        {
+          "name": "中性",
+          "value": 446
+        },
+        {
+          "name": "消极",
+          "value": 221
+        }
+      ],
+      "keyword_cloud": [
+        {
+          "name": "梵净山",
+          "value": 1687
+        },
+        {
+          "name": "金顶",
+          "value": 1620
+        },
+        {
+          "name": "索道",
+          "value": 824
+        },
+        {
+          "name": "排队",
+          "value": 730
+        },
+        {
+          "name": "红云",
+          "value": 701
+        },
+        {
+          "name": "缆车",
+          "value": 577
+        },
+        {
+          "name": "小时",
+          "value": 452
+        },
+        {
+          "name": "景色",
+          "value": 424
+        },
+        {
+          "name": "天气",
+          "value": 403
+        },
+        {
+          "name": "时间",
+          "value": 379
+        },
+        {
+          "name": "蘑菇石",
+          "value": 373
+        },
+        {
+          "name": "上山",
+          "value": 358
+        }
+      ],
+      "topic_summary": [
+        {
+          "topic": "交通组织",
+          "mentions": 898,
+          "avg_sentiment": 0.516,
+          "keywords": [
+            "索道",
+            "排队",
+            "缆车"
+          ],
+          "insight": "交通组织在评论中出现 898 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "自然风光",
+          "mentions": 409,
+          "avg_sentiment": 1.704,
+          "keywords": [
+            "山顶",
+            "云海",
+            "瀑布"
+          ],
+          "insight": "自然风光在评论中出现 409 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "住宿餐饮",
+          "mentions": 54,
+          "avg_sentiment": 2.598,
+          "keywords": [
+            "酒店",
+            "民宿",
+            "价格"
+          ],
+          "insight": "住宿餐饮在评论中出现 54 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "亲子休闲",
+          "mentions": 22,
+          "avg_sentiment": 1.686,
+          "keywords": [
+            "拍照",
+            "亲子",
+            "散步"
+          ],
+          "insight": "亲子休闲在评论中出现 22 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "文化体验",
+          "mentions": 15,
+          "avg_sentiment": 1.767,
+          "keywords": [
+            "讲解",
+            "古镇",
+            "苗族"
+          ],
+          "insight": "文化体验在评论中出现 15 次，是游客关注度较高的体验维度。"
+        }
+      ],
+      "scenic_sentiment_rank": [
+        {
+          "scenic_name": "梵净山",
+          "city": "铜仁市",
+          "review_count": 1999,
+          "avg_rating": 4.76,
+          "avg_sentiment": 1.166,
+          "positive_ratio": 0.666
+        }
+      ]
+    },
+    {
+      "city": "黔东南州",
+      "review_count": 2875,
+      "sentiment_distribution": [
+        {
+          "name": "积极",
+          "value": 1997
+        },
+        {
+          "name": "中性",
+          "value": 674
+        },
+        {
+          "name": "消极",
+          "value": 204
+        }
+      ],
+      "keyword_cloud": [
+        {
+          "name": "苗寨",
+          "value": 1964
+        },
+        {
+          "name": "苗族",
+          "value": 946
+        },
+        {
+          "name": "西江",
+          "value": 909
+        },
+        {
+          "name": "千户",
+          "value": 907
+        },
+        {
+          "name": "夜景",
+          "value": 773
+        },
+        {
+          "name": "镇远",
+          "value": 715
+        },
+        {
+          "name": "古镇",
+          "value": 661
+        },
+        {
+          "name": "景色",
+          "value": 527
+        },
+        {
+          "name": "晚上",
+          "value": 495
+        },
+        {
+          "name": "观景台",
+          "value": 486
+        },
+        {
+          "name": "古城",
+          "value": 475
+        },
+        {
+          "name": "地方",
+          "value": 468
+        }
+      ],
+      "topic_summary": [
+        {
+          "topic": "文化体验",
+          "mentions": 1125,
+          "avg_sentiment": 1.69,
+          "keywords": [
+            "苗族",
+            "古镇",
+            "夜景"
+          ],
+          "insight": "文化体验在评论中出现 1125 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "住宿餐饮",
+          "mentions": 420,
+          "avg_sentiment": 1.658,
+          "keywords": [
+            "民宿",
+            "酒店",
+            "住宿"
+          ],
+          "insight": "住宿餐饮在评论中出现 420 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "自然风光",
+          "mentions": 342,
+          "avg_sentiment": 1.491,
+          "keywords": [
+            "古城",
+            "山顶",
+            "瀑布"
+          ],
+          "insight": "自然风光在评论中出现 342 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "交通组织",
+          "mentions": 260,
+          "avg_sentiment": 0.692,
+          "keywords": [
+            "排队",
+            "交通",
+            "高铁"
+          ],
+          "insight": "交通组织在评论中出现 260 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "亲子休闲",
+          "mentions": 91,
+          "avg_sentiment": 1.632,
+          "keywords": [
+            "拍照",
+            "亲子",
+            "漂流"
+          ],
+          "insight": "亲子休闲在评论中出现 91 次，是游客关注度较高的体验维度。"
+        }
+      ],
+      "scenic_sentiment_rank": [
+        {
+          "scenic_name": "西江千户苗寨",
+          "city": "黔东南州",
+          "review_count": 1999,
+          "avg_rating": 4.59,
+          "avg_sentiment": 1.602,
+          "positive_ratio": 0.691
+        },
+        {
+          "scenic_name": "镇远古城",
+          "city": "黔东南州",
+          "review_count": 876,
+          "avg_rating": 4.45,
+          "avg_sentiment": 1.368,
+          "positive_ratio": 0.702
+        }
+      ]
+    },
+    {
+      "city": "黔南州",
+      "review_count": 1998,
+      "sentiment_distribution": [
+        {
+          "name": "积极",
+          "value": 1709
+        },
+        {
+          "name": "中性",
+          "value": 260
+        },
+        {
+          "name": "消极",
+          "value": 29
+        }
+      ],
+      "keyword_cloud": [
+        {
+          "name": "七孔",
+          "value": 3021
+        },
+        {
+          "name": "瀑布",
+          "value": 1262
+        },
+        {
+          "name": "景点",
+          "value": 951
+        },
+        {
+          "name": "景色",
+          "value": 716
+        },
+        {
+          "name": "荔波",
+          "value": 626
+        },
+        {
+          "name": "卧龙",
+          "value": 522
+        },
+        {
+          "name": "东门",
+          "value": 513
+        },
+        {
+          "name": "森林",
+          "value": 494
+        },
+        {
+          "name": "西门",
+          "value": 460
+        },
+        {
+          "name": "时间",
+          "value": 387
+        },
+        {
+          "name": "鸳鸯",
+          "value": 379
+        },
+        {
+          "name": "好好",
+          "value": 360
+        }
+      ],
+      "topic_summary": [
+        {
+          "topic": "自然风光",
+          "mentions": 910,
+          "avg_sentiment": 1.973,
+          "keywords": [
+            "瀑布",
+            "峡谷",
+            "宝石"
+          ],
+          "insight": "自然风光在评论中出现 910 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "交通组织",
+          "mentions": 246,
+          "avg_sentiment": 1.628,
+          "keywords": [
+            "排队",
+            "交通",
+            "接驳"
+          ],
+          "insight": "交通组织在评论中出现 246 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "亲子休闲",
+          "mentions": 171,
+          "avg_sentiment": 2.123,
+          "keywords": [
+            "漂流",
+            "拍照",
+            "亲子"
+          ],
+          "insight": "亲子休闲在评论中出现 171 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "住宿餐饮",
+          "mentions": 86,
+          "avg_sentiment": 2.379,
+          "keywords": [
+            "民宿",
+            "酒店",
+            "住宿"
+          ],
+          "insight": "住宿餐饮在评论中出现 86 次，是游客关注度较高的体验维度。"
+        },
+        {
+          "topic": "文化体验",
+          "mentions": 26,
+          "avg_sentiment": 2.085,
+          "keywords": [
+            "讲解",
+            "古镇",
+            "苗族"
+          ],
+          "insight": "文化体验在评论中出现 26 次，是游客关注度较高的体验维度。"
+        }
+      ],
+      "scenic_sentiment_rank": [
+        {
+          "scenic_name": "荔波小七孔",
+          "city": "黔南州",
+          "review_count": 1998,
+          "avg_rating": 4.89,
+          "avg_sentiment": 1.931,
+          "positive_ratio": 0.855
+        }
+      ]
+    }
+  ]
+}

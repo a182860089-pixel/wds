@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贵州旅游数据分析与可视化</title>
+    <link rel="stylesheet" href="./styles.css?v=20260318-1" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Python 数据分析 · 原生 JS 可视化</p>
+          <h1>贵州旅游数据分析与可视化单页大屏</h1>
+          <p class="hero-desc">
+            基于公开统计数据与携程景点真实评论，展示贵州旅游客流趋势、评论情绪、游客画像、消费结构与景区经济带动效应。
+          </p>
+        </div>
+        <div class="toolbar-card">
+          <div class="toolbar-group">
+            <label for="cityFilter">城市筛选</label>
+            <select id="cityFilter"></select>
+          </div>
+          <div class="toolbar-group">
+            <span>时间范围</span>
+            <div id="timeRangeButtons" class="range-buttons"></div>
+          </div>
+        </div>
+      </header>
+
+      <div id="statusBanner" class="status-banner hidden"></div>
+
+      <section class="panel overview-panel">
+        <div class="panel-header">
+          <div>
+            <p class="panel-kicker">全局概览</p>
+            <h2>旅游规模与热点分布</h2>
+          </div>
+          <p id="updatedAt" class="panel-meta"></p>
+        </div>
+        <div id="kpiGrid" class="kpi-grid"></div>
+        <div class="overview-body">
+          <div class="mini-board">
+            <div class="mini-board-header">
+              <h3>市州热度排行</h3>
+              <span>按游客规模</span>
+            </div>
+            <ol id="cityRankList" class="rank-list"></ol>
+          </div>
+          <div class="mini-board">
+            <div class="mini-board-header">
+              <h3>热点景区速览</h3>
+              <span>按景区年客流</span>
+            </div>
+            <div id="scenicPreview" class="scenic-preview-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="panel map-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">空间分布</p>
+              <h2>贵州市州热力与核心景区</h2>
+            </div>
+            <p class="panel-meta">支持点击地图联动城市筛选</p>
+          </div>
+          <div id="mapChart" class="chart tall-chart"></div>
+        </section>
+
+        <section class="panel trend-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">时间趋势</p>
+              <h2>月度客流与旅游收入走势</h2>
+            </div>
+            <p class="panel-meta">时间范围按钮只影响趋势类图表</p>
+          </div>
+          <div id="trendChart" class="chart"></div>
+          <div id="holidaySummary" class="holiday-summary"></div>
+        </section>
+
+        <section class="panel review-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">评论洞察</p>
+              <h2>情感分布、关键词与主题摘要</h2>
+            </div>
+            <p class="panel-meta">评论源固定为携程景点评论</p>
+          </div>
+          <div class="split-grid">
+            <div id="sentimentChart" class="chart small-chart"></div>
+            <div id="keywordChart" class="chart small-chart"></div>
+          </div>
+          <div id="topicList" class="topic-list"></div>
+        </section>
+
+        <section class="panel profile-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">游客画像</p>
+              <h2>市场细分与客源地结构</h2>
+            </div>
+            <p class="panel-meta">基于客源地、评分、情感和文本特征聚类</p>
+          </div>
+          <div class="split-grid">
+            <div id="profileChart" class="chart small-chart"></div>
+            <div id="originChart" class="chart small-chart"></div>
+          </div>
+          <div id="profileCards" class="profile-grid"></div>
+        </section>
+
+        <section class="panel consumption-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">消费结构</p>
+              <h2>游客消费分布与城市对比</h2>
+            </div>
+            <p class="panel-meta">消费类别统一为交通、住宿、餐饮、购物、娱乐</p>
+          </div>
+          <div class="split-grid">
+            <div id="categoryChart" class="chart small-chart"></div>
+            <div id="cityCompareChart" class="chart small-chart"></div>
+          </div>
+          <div class="impact-section">
+            <div id="impactChart" class="chart small-chart"></div>
+            <div class="impact-strip">
+              <div class="mini-board-header">
+                <h3>景区经济带动指数</h3>
+                <span>按住宿、餐饮、零售、就业四项维度综合计算</span>
+              </div>
+              <div id="impactList" class="impact-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel recommendation-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">策略建议</p>
+              <h2>数据驱动的旅游发展建议</h2>
+            </div>
+            <p class="panel-meta">建议卡片可直接整理进论文结论部分</p>
+          </div>
+          <div id="recommendationCards" class="recommendation-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/echarts.min.js"></script>
+    <script src="./main.js?v=20260318-1"></script>
+  </body>
+</html>

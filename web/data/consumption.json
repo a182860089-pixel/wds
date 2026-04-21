@@ -1,0 +1,486 @@
+{
+  "category_share": [
+    {
+      "name": "住宿",
+      "value": 787
+    },
+    {
+      "name": "餐饮",
+      "value": 674
+    },
+    {
+      "name": "交通",
+      "value": 558
+    },
+    {
+      "name": "购物",
+      "value": 453
+    },
+    {
+      "name": "娱乐",
+      "value": 337
+    }
+  ],
+  "city_compare": [
+    {
+      "city": "贵阳市",
+      "value": 627
+    },
+    {
+      "city": "遵义市",
+      "value": 500
+    },
+    {
+      "city": "黔东南州",
+      "value": 337
+    },
+    {
+      "city": "黔南州",
+      "value": 307
+    },
+    {
+      "city": "安顺市",
+      "value": 279
+    },
+    {
+      "city": "毕节市",
+      "value": 218
+    },
+    {
+      "city": "铜仁市",
+      "value": 205
+    },
+    {
+      "city": "黔西南州",
+      "value": 192
+    },
+    {
+      "city": "六盘水市",
+      "value": 144
+    }
+  ],
+  "price_trend": [
+    {
+      "month": "2024-01",
+      "avg_spend_yuan": 1069.15
+    },
+    {
+      "month": "2024-02",
+      "avg_spend_yuan": 1118.64
+    },
+    {
+      "month": "2024-03",
+      "avg_spend_yuan": 1096.77
+    },
+    {
+      "month": "2024-04",
+      "avg_spend_yuan": 1091.95
+    },
+    {
+      "month": "2024-05",
+      "avg_spend_yuan": 1132.2
+    },
+    {
+      "month": "2024-06",
+      "avg_spend_yuan": 1144.93
+    },
+    {
+      "month": "2024-07",
+      "avg_spend_yuan": 1175.32
+    },
+    {
+      "month": "2024-08",
+      "avg_spend_yuan": 1186.54
+    },
+    {
+      "month": "2024-09",
+      "avg_spend_yuan": 1145.33
+    },
+    {
+      "month": "2024-10",
+      "avg_spend_yuan": 1234.6
+    },
+    {
+      "month": "2024-11",
+      "avg_spend_yuan": 1152.34
+    },
+    {
+      "month": "2024-12",
+      "avg_spend_yuan": 1171.81
+    }
+  ],
+  "scenic_impact": [
+    {
+      "scenic_name": "黄果树瀑布",
+      "city": "安顺市",
+      "lodging_index": 88,
+      "catering_index": 92,
+      "retail_index": 79,
+      "jobs_index": 76,
+      "impact_score": 86.4
+    },
+    {
+      "scenic_name": "西江千户苗寨",
+      "city": "黔东南州",
+      "lodging_index": 84,
+      "catering_index": 86,
+      "retail_index": 74,
+      "jobs_index": 71,
+      "impact_score": 81.4
+    },
+    {
+      "scenic_name": "荔波小七孔",
+      "city": "黔南州",
+      "lodging_index": 79,
+      "catering_index": 82,
+      "retail_index": 67,
+      "jobs_index": 68,
+      "impact_score": 76.55
+    },
+    {
+      "scenic_name": "梵净山",
+      "city": "铜仁市",
+      "lodging_index": 76,
+      "catering_index": 79,
+      "retail_index": 62,
+      "jobs_index": 65,
+      "impact_score": 73.15
+    },
+    {
+      "scenic_name": "万峰林",
+      "city": "黔西南州",
+      "lodging_index": 73,
+      "catering_index": 75,
+      "retail_index": 60,
+      "jobs_index": 63,
+      "impact_score": 70.1
+    },
+    {
+      "scenic_name": "赤水丹霞",
+      "city": "遵义市",
+      "lodging_index": 71,
+      "catering_index": 74,
+      "retail_index": 58,
+      "jobs_index": 61,
+      "impact_score": 68.45
+    },
+    {
+      "scenic_name": "青岩古镇",
+      "city": "贵阳市",
+      "lodging_index": 70,
+      "catering_index": 73,
+      "retail_index": 61,
+      "jobs_index": 58,
+      "impact_score": 68.05
+    },
+    {
+      "scenic_name": "镇远古城",
+      "city": "黔东南州",
+      "lodging_index": 68,
+      "catering_index": 72,
+      "retail_index": 55,
+      "jobs_index": 59,
+      "impact_score": 65.9
+    },
+    {
+      "scenic_name": "百里杜鹃",
+      "city": "毕节市",
+      "lodging_index": 66,
+      "catering_index": 69,
+      "retail_index": 53,
+      "jobs_index": 57,
+      "impact_score": 63.55
+    },
+    {
+      "scenic_name": "织金洞",
+      "city": "毕节市",
+      "lodging_index": 64,
+      "catering_index": 67,
+      "retail_index": 51,
+      "jobs_index": 54,
+      "impact_score": 61.45
+    },
+    {
+      "scenic_name": "乌蒙大草原",
+      "city": "六盘水市",
+      "lodging_index": 62,
+      "catering_index": 65,
+      "retail_index": 49,
+      "jobs_index": 52,
+      "impact_score": 59.45
+    },
+    {
+      "scenic_name": "马岭河峡谷",
+      "city": "黔西南州",
+      "lodging_index": 61,
+      "catering_index": 64,
+      "retail_index": 47,
+      "jobs_index": 50,
+      "impact_score": 58.15
+    }
+  ],
+  "city_category_detail": [
+    {
+      "city": "贵阳市",
+      "category": "交通",
+      "amount_100m": 121
+    },
+    {
+      "city": "贵阳市",
+      "category": "住宿",
+      "amount_100m": 176
+    },
+    {
+      "city": "贵阳市",
+      "category": "餐饮",
+      "amount_100m": 149
+    },
+    {
+      "city": "贵阳市",
+      "category": "购物",
+      "amount_100m": 102
+    },
+    {
+      "city": "贵阳市",
+      "category": "娱乐",
+      "amount_100m": 79
+    },
+    {
+      "city": "遵义市",
+      "category": "交通",
+      "amount_100m": 98
+    },
+    {
+      "city": "遵义市",
+      "category": "住宿",
+      "amount_100m": 138
+    },
+    {
+      "city": "遵义市",
+      "category": "餐饮",
+      "amount_100m": 121
+    },
+    {
+      "city": "遵义市",
+      "category": "购物",
+      "amount_100m": 82
+    },
+    {
+      "city": "遵义市",
+      "category": "娱乐",
+      "amount_100m": 61
+    },
+    {
+      "city": "六盘水市",
+      "category": "交通",
+      "amount_100m": 29
+    },
+    {
+      "city": "六盘水市",
+      "category": "住宿",
+      "amount_100m": 41
+    },
+    {
+      "city": "六盘水市",
+      "category": "餐饮",
+      "amount_100m": 34
+    },
+    {
+      "city": "六盘水市",
+      "category": "购物",
+      "amount_100m": 23
+    },
+    {
+      "city": "六盘水市",
+      "category": "娱乐",
+      "amount_100m": 17
+    },
+    {
+      "city": "安顺市",
+      "category": "交通",
+      "amount_100m": 56
+    },
+    {
+      "city": "安顺市",
+      "category": "住宿",
+      "amount_100m": 79
+    },
+    {
+      "city": "安顺市",
+      "category": "餐饮",
+      "amount_100m": 69
+    },
+    {
+      "city": "安顺市",
+      "category": "购物",
+      "amount_100m": 43
+    },
+    {
+      "city": "安顺市",
+      "category": "娱乐",
+      "amount_100m": 32
+    },
+    {
+      "city": "毕节市",
+      "category": "交通",
+      "amount_100m": 44
+    },
+    {
+      "city": "毕节市",
+      "category": "住宿",
+      "amount_100m": 61
+    },
+    {
+      "city": "毕节市",
+      "category": "餐饮",
+      "amount_100m": 52
+    },
+    {
+      "city": "毕节市",
+      "category": "购物",
+      "amount_100m": 35
+    },
+    {
+      "city": "毕节市",
+      "category": "娱乐",
+      "amount_100m": 26
+    },
+    {
+      "city": "铜仁市",
+      "category": "交通",
+      "amount_100m": 41
+    },
+    {
+      "city": "铜仁市",
+      "category": "住宿",
+      "amount_100m": 58
+    },
+    {
+      "city": "铜仁市",
+      "category": "餐饮",
+      "amount_100m": 49
+    },
+    {
+      "city": "铜仁市",
+      "category": "购物",
+      "amount_100m": 33
+    },
+    {
+      "city": "铜仁市",
+      "category": "娱乐",
+      "amount_100m": 24
+    },
+    {
+      "city": "黔西南州",
+      "category": "交通",
+      "amount_100m": 38
+    },
+    {
+      "city": "黔西南州",
+      "category": "住宿",
+      "amount_100m": 54
+    },
+    {
+      "city": "黔西南州",
+      "category": "餐饮",
+      "amount_100m": 46
+    },
+    {
+      "city": "黔西南州",
+      "category": "购物",
+      "amount_100m": 31
+    },
+    {
+      "city": "黔西南州",
+      "category": "娱乐",
+      "amount_100m": 23
+    },
+    {
+      "city": "黔东南州",
+      "category": "交通",
+      "amount_100m": 68
+    },
+    {
+      "city": "黔东南州",
+      "category": "住宿",
+      "amount_100m": 94
+    },
+    {
+      "city": "黔东南州",
+      "category": "餐饮",
+      "amount_100m": 81
+    },
+    {
+      "city": "黔东南州",
+      "category": "购物",
+      "amount_100m": 55
+    },
+    {
+      "city": "黔东南州",
+      "category": "娱乐",
+      "amount_100m": 39
+    },
+    {
+      "city": "黔南州",
+      "category": "交通",
+      "amount_100m": 63
+    },
+    {
+      "city": "黔南州",
+      "category": "住宿",
+      "amount_100m": 86
+    },
+    {
+      "city": "黔南州",
+      "category": "餐饮",
+      "amount_100m": 73
+    },
+    {
+      "city": "黔南州",
+      "category": "购物",
+      "amount_100m": 49
+    },
+    {
+      "city": "黔南州",
+      "category": "娱乐",
+      "amount_100m": 36
+    }
+  ],
+  "city_reference": [
+    {
+      "city": "贵阳市",
+      "revenue_100m": 2215.43,
+      "visitors_10k": 16700.44
+    },
+    {
+      "city": "六盘水市",
+      "revenue_100m": 376.0,
+      "visitors_10k": 3655.0
+    },
+    {
+      "city": "安顺市",
+      "revenue_100m": 639.36,
+      "visitors_10k": 5977.26
+    },
+    {
+      "city": "铜仁市",
+      "revenue_100m": 1450.0,
+      "visitors_10k": 12000.0
+    },
+    {
+      "city": "黔西南州",
+      "revenue_100m": 460.38,
+      "visitors_10k": 4700.0
+    },
+    {
+      "city": "黔东南州",
+      "revenue_100m": 976.64,
+      "visitors_10k": 8704.6
+    },
+    {
+      "city": "黔南州",
+      "revenue_100m": 1059.0,
+      "visitors_10k": 10800.0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿holiday,month,visitors_10k,revenue_100m,source_type,source_note
+春节,2024-02,2502.52,164.25,derived_from_official_growth,"根据2025年春节贵州文旅官方同比增速倒推2024年值"
+五一,2024-05,3491.77,215.09,official_public,"文旅部2024年五一假期贵州公开口径"
+中秋,2024-09,1164.51,68.75,official_public,"文旅部2024年中秋假期贵州公开口径"

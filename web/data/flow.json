@@ -1,0 +1,1402 @@
+{
+  "monthly_trend": [
+    {
+      "month": "2024-01",
+      "visitors_10k": 1880,
+      "revenue_100m": 201
+    },
+    {
+      "month": "2024-02",
+      "visitors_10k": 2360,
+      "revenue_100m": 264
+    },
+    {
+      "month": "2024-03",
+      "visitors_10k": 2480,
+      "revenue_100m": 272
+    },
+    {
+      "month": "2024-04",
+      "visitors_10k": 2610,
+      "revenue_100m": 285
+    },
+    {
+      "month": "2024-05",
+      "visitors_10k": 2950,
+      "revenue_100m": 334
+    },
+    {
+      "month": "2024-06",
+      "visitors_10k": 2760,
+      "revenue_100m": 316
+    },
+    {
+      "month": "2024-07",
+      "visitors_10k": 3080,
+      "revenue_100m": 362
+    },
+    {
+      "month": "2024-08",
+      "visitors_10k": 3270,
+      "revenue_100m": 388
+    },
+    {
+      "month": "2024-09",
+      "visitors_10k": 2890,
+      "revenue_100m": 331
+    },
+    {
+      "month": "2024-10",
+      "visitors_10k": 3410,
+      "revenue_100m": 421
+    },
+    {
+      "month": "2024-11",
+      "visitors_10k": 2560,
+      "revenue_100m": 295
+    },
+    {
+      "month": "2024-12",
+      "visitors_10k": 2270,
+      "revenue_100m": 266
+    }
+  ],
+  "holiday_trend": [
+    {
+      "holiday": "春节",
+      "month": "2024-02",
+      "visitors_10k": 2502.52,
+      "revenue_100m": 164.25,
+      "source_type": "derived_from_official_growth",
+      "source_note": "根据2025年春节贵州文旅官方同比增速倒推2024年值"
+    },
+    {
+      "holiday": "五一",
+      "month": "2024-05",
+      "visitors_10k": 3491.77,
+      "revenue_100m": 215.09,
+      "source_type": "official_public",
+      "source_note": "文旅部2024年五一假期贵州公开口径"
+    },
+    {
+      "holiday": "中秋",
+      "month": "2024-09",
+      "visitors_10k": 1164.51,
+      "revenue_100m": 68.75,
+      "source_type": "official_public",
+      "source_note": "文旅部2024年中秋假期贵州公开口径"
+    }
+  ],
+  "city_heat": [
+    {
+      "name": "贵阳市",
+      "map_name": "贵阳市",
+      "value": 16700.44,
+      "revenue_100m": 2215.43,
+      "lon": 106.6302,
+      "lat": 26.647
+    },
+    {
+      "name": "六盘水市",
+      "map_name": "六盘水市",
+      "value": 3655.0,
+      "revenue_100m": 376.0,
+      "lon": 104.8303,
+      "lat": 26.5927
+    },
+    {
+      "name": "安顺市",
+      "map_name": "安顺市",
+      "value": 5977.26,
+      "revenue_100m": 639.36,
+      "lon": 105.9476,
+      "lat": 26.2537
+    },
+    {
+      "name": "铜仁市",
+      "map_name": "铜仁市",
+      "value": 12000.0,
+      "revenue_100m": 1450.0,
+      "lon": 109.1895,
+      "lat": 27.7183
+    },
+    {
+      "name": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "value": 4700.0,
+      "revenue_100m": 460.38,
+      "lon": 104.9064,
+      "lat": 25.0872
+    },
+    {
+      "name": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "value": 8704.6,
+      "revenue_100m": 976.64,
+      "lon": 107.9775,
+      "lat": 26.5834
+    },
+    {
+      "name": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "value": 10800.0,
+      "revenue_100m": 1059.0,
+      "lon": 107.5223,
+      "lat": 26.2537
+    }
+  ],
+  "scenic_heat": [
+    {
+      "scenic_name": "黄果树瀑布",
+      "city": "安顺市",
+      "value": 512,
+      "heat_index": 89,
+      "lon": 105.679,
+      "lat": 25.9872,
+      "comment_count": 36719.0,
+      "comment_score": 4.6,
+      "source_url": "https://you.ctrip.com/sight/zhenning2356/17681.html",
+      "district_name": "镇宁"
+    },
+    {
+      "scenic_name": "西江千户苗寨",
+      "city": "黔东南州",
+      "value": 468,
+      "heat_index": 86,
+      "lon": 108.1718,
+      "lat": 26.4959,
+      "comment_count": 23994.0,
+      "comment_score": 4.2,
+      "source_url": "https://you.ctrip.com/sight/leishan2345/44302.html",
+      "district_name": "雷山"
+    },
+    {
+      "scenic_name": "梵净山",
+      "city": "铜仁市",
+      "value": 382,
+      "heat_index": 90,
+      "lon": 108.7032,
+      "lat": 27.9154,
+      "comment_count": 18845.0,
+      "comment_score": 4.5,
+      "source_url": "https://you.ctrip.com/sight/jiangkou2334/21690.html",
+      "district_name": "江口"
+    },
+    {
+      "scenic_name": "荔波小七孔",
+      "city": "黔南州",
+      "value": 356,
+      "heat_index": 87,
+      "lon": 107.8846,
+      "lat": 25.2607,
+      "comment_count": 23084.0,
+      "comment_score": 4.7,
+      "source_url": "https://you.ctrip.com/sight/libo659/107386.html",
+      "district_name": "荔波"
+    },
+    {
+      "scenic_name": "万峰林",
+      "city": "黔西南州",
+      "value": 274,
+      "heat_index": 84,
+      "lon": 104.8921,
+      "lat": 25.1215,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    },
+    {
+      "scenic_name": "赤水丹霞",
+      "city": "遵义市",
+      "value": 248,
+      "heat_index": 81,
+      "lon": 105.6988,
+      "lat": 28.4043,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    },
+    {
+      "scenic_name": "镇远古城",
+      "city": "黔东南州",
+      "value": 226,
+      "heat_index": 75,
+      "lon": 108.4235,
+      "lat": 27.0501,
+      "comment_count": 1780.0,
+      "comment_score": 4.4,
+      "source_url": "https://you.ctrip.com/sight/zhenyuancounty1840/1410722.html",
+      "district_name": "镇远县"
+    },
+    {
+      "scenic_name": "百里杜鹃",
+      "city": "毕节市",
+      "value": 203,
+      "heat_index": 78,
+      "lon": 105.8837,
+      "lat": 27.2198,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    },
+    {
+      "scenic_name": "青岩古镇",
+      "city": "贵阳市",
+      "value": 198,
+      "heat_index": 81,
+      "lon": 106.9695,
+      "lat": 26.33,
+      "comment_count": 9164.0,
+      "comment_score": 4.3,
+      "source_url": "https://you.ctrip.com/sight/guiyang33/20403.html",
+      "district_name": "贵阳"
+    },
+    {
+      "scenic_name": "织金洞",
+      "city": "毕节市",
+      "value": 165,
+      "heat_index": 72,
+      "lon": 105.7607,
+      "lat": 26.6791,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    },
+    {
+      "scenic_name": "乌蒙大草原",
+      "city": "六盘水市",
+      "value": 149,
+      "heat_index": 70,
+      "lon": 104.7126,
+      "lat": 26.163,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    },
+    {
+      "scenic_name": "马岭河峡谷",
+      "city": "黔西南州",
+      "value": 138,
+      "heat_index": 69,
+      "lon": 104.9031,
+      "lat": 25.0942,
+      "comment_count": null,
+      "comment_score": null,
+      "source_url": null,
+      "district_name": null
+    }
+  ],
+  "city_monthly_estimate": [
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 965.46,
+      "revenue_100m": 119.22
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 1211.96,
+      "revenue_100m": 156.59
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 1273.59,
+      "revenue_100m": 161.34
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 1340.35,
+      "revenue_100m": 169.05
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 1514.95,
+      "revenue_100m": 198.11
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 1417.38,
+      "revenue_100m": 187.44
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 1581.71,
+      "revenue_100m": 214.72
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 1679.29,
+      "revenue_100m": 230.14
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 1484.14,
+      "revenue_100m": 196.33
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 1751.18,
+      "revenue_100m": 249.72
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 1314.67,
+      "revenue_100m": 174.98
+    },
+    {
+      "city": "贵阳市",
+      "map_name": "贵阳市",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 1165.74,
+      "revenue_100m": 157.78
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 211.3,
+      "revenue_100m": 20.23
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 265.25,
+      "revenue_100m": 26.58
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 278.73,
+      "revenue_100m": 27.38
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 293.34,
+      "revenue_100m": 28.69
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 331.56,
+      "revenue_100m": 33.62
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 310.2,
+      "revenue_100m": 31.81
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 346.17,
+      "revenue_100m": 36.44
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 367.52,
+      "revenue_100m": 39.06
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 324.81,
+      "revenue_100m": 33.32
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 383.26,
+      "revenue_100m": 42.38
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 287.72,
+      "revenue_100m": 29.7
+    },
+    {
+      "city": "六盘水市",
+      "map_name": "六盘水市",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 255.13,
+      "revenue_100m": 26.78
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 345.55,
+      "revenue_100m": 34.41
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 433.77,
+      "revenue_100m": 45.19
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 455.83,
+      "revenue_100m": 46.56
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 479.72,
+      "revenue_100m": 48.79
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 542.22,
+      "revenue_100m": 57.17
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 507.3,
+      "revenue_100m": 54.09
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 566.11,
+      "revenue_100m": 61.97
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 601.03,
+      "revenue_100m": 66.42
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 531.19,
+      "revenue_100m": 56.66
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 626.77,
+      "revenue_100m": 72.07
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 470.53,
+      "revenue_100m": 50.5
+    },
+    {
+      "city": "安顺市",
+      "map_name": "安顺市",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 417.23,
+      "revenue_100m": 45.53
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 693.73,
+      "revenue_100m": 78.03
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 870.85,
+      "revenue_100m": 102.49
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 915.13,
+      "revenue_100m": 105.6
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 963.1,
+      "revenue_100m": 110.64
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 1088.56,
+      "revenue_100m": 129.67
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 1018.45,
+      "revenue_100m": 122.68
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 1136.53,
+      "revenue_100m": 140.54
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 1206.64,
+      "revenue_100m": 150.63
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 1066.42,
+      "revenue_100m": 128.5
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 1258.3,
+      "revenue_100m": 163.44
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 944.65,
+      "revenue_100m": 114.52
+    },
+    {
+      "city": "铜仁市",
+      "map_name": "铜仁市",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 837.64,
+      "revenue_100m": 103.27
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 271.71,
+      "revenue_100m": 24.78
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 341.08,
+      "revenue_100m": 32.54
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 358.43,
+      "revenue_100m": 33.53
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 377.21,
+      "revenue_100m": 35.13
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 426.35,
+      "revenue_100m": 41.17
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 398.89,
+      "revenue_100m": 38.95
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 445.14,
+      "revenue_100m": 44.62
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 472.6,
+      "revenue_100m": 47.83
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 417.68,
+      "revenue_100m": 40.8
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 492.84,
+      "revenue_100m": 51.89
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 369.99,
+      "revenue_100m": 36.36
+    },
+    {
+      "city": "黔西南州",
+      "map_name": "黔西南布依族苗族自治州",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 328.08,
+      "revenue_100m": 32.79
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 503.22,
+      "revenue_100m": 52.56
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 631.7,
+      "revenue_100m": 69.03
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 663.82,
+      "revenue_100m": 71.12
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 698.62,
+      "revenue_100m": 74.52
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 789.62,
+      "revenue_100m": 87.34
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 738.77,
+      "revenue_100m": 82.63
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 824.42,
+      "revenue_100m": 94.66
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 875.28,
+      "revenue_100m": 101.46
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 773.56,
+      "revenue_100m": 86.55
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 912.75,
+      "revenue_100m": 110.08
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 685.23,
+      "revenue_100m": 77.14
+    },
+    {
+      "city": "黔东南州",
+      "map_name": "黔东南苗族侗族自治州",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 607.61,
+      "revenue_100m": 69.55
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-01",
+      "month_no": 1,
+      "visitors_10k": 624.35,
+      "revenue_100m": 56.99
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-02",
+      "month_no": 2,
+      "visitors_10k": 783.76,
+      "revenue_100m": 74.85
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-03",
+      "month_no": 3,
+      "visitors_10k": 823.62,
+      "revenue_100m": 77.12
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-04",
+      "month_no": 4,
+      "visitors_10k": 866.79,
+      "revenue_100m": 80.81
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-05",
+      "month_no": 5,
+      "visitors_10k": 979.7,
+      "revenue_100m": 94.7
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-06",
+      "month_no": 6,
+      "visitors_10k": 916.61,
+      "revenue_100m": 89.6
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-07",
+      "month_no": 7,
+      "visitors_10k": 1022.88,
+      "revenue_100m": 102.64
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-08",
+      "month_no": 8,
+      "visitors_10k": 1085.98,
+      "revenue_100m": 110.01
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-09",
+      "month_no": 9,
+      "visitors_10k": 959.78,
+      "revenue_100m": 93.85
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-10",
+      "month_no": 10,
+      "visitors_10k": 1132.47,
+      "revenue_100m": 119.37
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-11",
+      "month_no": 11,
+      "visitors_10k": 850.18,
+      "revenue_100m": 83.64
+    },
+    {
+      "city": "黔南州",
+      "map_name": "黔南布依族苗族自治州",
+      "month": "2024-12",
+      "month_no": 12,
+      "visitors_10k": 753.87,
+      "revenue_100m": 75.42
+    }
+  ],
+  "time_buckets": {
+    "全年": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "旺季": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "淡季": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ]
+  },
+  "forecast": {
+    "models": {
+      "visitors": [
+        {
+          "model": "LinearRegression",
+          "target": "visitors",
+          "mae": 2024.4208,
+          "rmse": 2210.5287,
+          "r2": -19.8802,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            3410.0,
+            2560.0,
+            2270.0
+          ],
+          "validation_pred": [
+            2220.73,
+            929.87,
+            -983.86
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            1876.94,
+            2341.05,
+            2537.83
+          ]
+        },
+        {
+          "model": "Ridge",
+          "target": "visitors",
+          "mae": 470.9612,
+          "rmse": 482.1892,
+          "r2": 0.0065,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            3410.0,
+            2560.0,
+            2270.0
+          ],
+          "validation_pred": [
+            3002.79,
+            2948.79,
+            2886.87
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            1999.82,
+            2241.13,
+            2467.58
+          ]
+        },
+        {
+          "model": "RandomForest",
+          "target": "visitors",
+          "mae": 470.137,
+          "rmse": 481.8518,
+          "r2": 0.0079,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            3410.0,
+            2560.0,
+            2270.0
+          ],
+          "validation_pred": [
+            2918.17,
+            2891.32,
+            2857.26
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            2073.48,
+            2259.97,
+            2465.67
+          ]
+        },
+        {
+          "model": "SVR",
+          "target": "visitors",
+          "mae": 439.6732,
+          "rmse": 479.3057,
+          "r2": 0.0183,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            3410.0,
+            2560.0,
+            2270.0
+          ],
+          "validation_pred": [
+            2757.24,
+            2749.68,
+            2746.57
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            2721.48,
+            2716.91,
+            2720.17
+          ]
+        }
+      ],
+      "revenue": [
+        {
+          "model": "LinearRegression",
+          "target": "revenue",
+          "mae": 351.4711,
+          "rmse": 384.3403,
+          "r2": -31.6311,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            421.0,
+            295.0,
+            266.0
+          ],
+          "validation_pred": [
+            218.92,
+            8.62,
+            -299.95
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            201.4,
+            259.47,
+            280.22
+          ]
+        },
+        {
+          "model": "Ridge",
+          "target": "revenue",
+          "mae": 61.2827,
+          "rmse": 62.1756,
+          "r2": 0.146,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            421.0,
+            295.0,
+            266.0
+          ],
+          "validation_pred": [
+            349.95,
+            341.71,
+            332.09
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            216.18,
+            244.46,
+            272.28
+          ]
+        },
+        {
+          "model": "RandomForest",
+          "target": "revenue",
+          "mae": 63.1144,
+          "rmse": 65.0782,
+          "r2": 0.0644,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            421.0,
+            295.0,
+            266.0
+          ],
+          "validation_pred": [
+            340.25,
+            337.28,
+            332.32
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            225.32,
+            249.86,
+            271.32
+          ]
+        },
+        {
+          "model": "SVR",
+          "target": "revenue",
+          "mae": 51.6732,
+          "rmse": 65.9921,
+          "r2": 0.038,
+          "validation_months": [
+            "2024-10",
+            "2024-11",
+            "2024-12"
+          ],
+          "validation_actual": [
+            421.0,
+            295.0,
+            266.0
+          ],
+          "validation_pred": [
+            313.24,
+            305.68,
+            302.57
+          ],
+          "future_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "future_pred": [
+            277.48,
+            272.91,
+            276.17
+          ]
+        }
+      ]
+    },
+    "best_models": {
+      "visitors": {
+        "model": "SVR",
+        "target": "visitors",
+        "mae": 439.6732,
+        "rmse": 479.3057,
+        "r2": 0.0183,
+        "validation_months": [
+          "2024-10",
+          "2024-11",
+          "2024-12"
+        ],
+        "validation_actual": [
+          3410.0,
+          2560.0,
+          2270.0
+        ],
+        "validation_pred": [
+          2757.24,
+          2749.68,
+          2746.57
+        ],
+        "future_months": [
+          "2025-01",
+          "2025-02",
+          "2025-03"
+        ],
+        "future_pred": [
+          2721.48,
+          2716.91,
+          2720.17
+        ]
+      },
+      "revenue": {
+        "model": "SVR",
+        "target": "revenue",
+        "mae": 51.6732,
+        "rmse": 65.9921,
+        "r2": 0.038,
+        "validation_months": [
+          "2024-10",
+          "2024-11",
+          "2024-12"
+        ],
+        "validation_actual": [
+          421.0,
+          295.0,
+          266.0
+        ],
+        "validation_pred": [
+          313.24,
+          305.68,
+          302.57
+        ],
+        "future_months": [
+          "2025-01",
+          "2025-02",
+          "2025-03"
+        ],
+        "future_pred": [
+          277.48,
+          272.91,
+          276.17
+        ]
+      }
+    },
+    "future_forecast": [
+      {
+        "month": "2025-01",
+        "visitors_10k": 2721.48,
+        "revenue_100m": 277.48,
+        "visitor_model": "SVR",
+        "revenue_model": "SVR"
+      },
+      {
+        "month": "2025-02",
+        "visitors_10k": 2716.91,
+        "revenue_100m": 272.91,
+        "visitor_model": "SVR",
+        "revenue_model": "SVR"
+      },
+      {
+        "month": "2025-03",
+        "visitors_10k": 2720.17,
+        "revenue_100m": 276.17,
+        "visitor_model": "SVR",
+        "revenue_model": "SVR"
+      }
+    ],
+    "future_by_model": {
+      "LinearRegression": {
+        "visitors": [
+          1876.94,
+          2341.05,
+          2537.83
+        ],
+        "revenue": [
+          201.4,
+          259.47,
+          280.22
+        ]
+      },
+      "Ridge": {
+        "visitors": [
+          1999.82,
+          2241.13,
+          2467.58
+        ],
+        "revenue": [
+          216.18,
+          244.46,
+          272.28
+        ]
+      },
+      "RandomForest": {
+        "visitors": [
+          2073.48,
+          2259.97,
+          2465.67
+        ],
+        "revenue": [
+          225.32,
+          249.86,
+          271.32
+        ]
+      },
+      "SVR": {
+        "visitors": [
+          2721.48,
+          2716.91,
+          2720.17
+        ],
+        "revenue": [
+          277.48,
+          272.91,
+          276.17
+        ]
+      }
+    }
+  }
+}

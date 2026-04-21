@@ -1,0 +1,1037 @@
+{
+  "generated_at": "2026-04-21 16:51:58",
+  "segment_summary": [
+    {
+      "segment_raw": 1,
+      "label": "来源待识别山水观光高满意客",
+      "tags": [
+        "未知客源",
+        "山水观光",
+        "高满意"
+      ],
+      "insight": "以未知客源为主，重点关注山水观光，平均评分 5.0 分，平均情感分 1.95。",
+      "size": 8172,
+      "share": 0.752,
+      "avg_rating": 4.99,
+      "avg_sentiment": 1.946,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "自然风光",
+      "dominant_origins": [
+        {
+          "name": "未知",
+          "value": 3672
+        },
+        {
+          "name": "贵州",
+          "value": 1574
+        },
+        {
+          "name": "广东",
+          "value": 353
+        }
+      ],
+      "top_scenics": [
+        {
+          "name": "荔波小七孔",
+          "value": 1729
+        },
+        {
+          "name": "黄果树瀑布",
+          "value": 1652
+        },
+        {
+          "name": "梵净山",
+          "value": 1526
+        }
+      ],
+      "sample_reviews": [
+        {
+          "scenic_name": "荔波小七孔",
+          "city": "黔南州",
+          "publish_date": "2016-06-10",
+          "rating": 5,
+          "ip_located_name": "nan",
+          "excerpt": "很值得推荐的一个地方，因七孔桥得名，推荐游玩的景色有68级瀑布（大气磅礴的感觉）、水上森林（感觉好像《爱丽丝梦游仙境》）、鸳鸯湖、卧龙谷，时间充"
+        },
+        {
+          "scenic_name": "镇远古城",
+          "city": "黔东南州",
+          "publish_date": "2019-03-20",
+          "rating": 5,
+          "ip_located_name": "nan",
+          "excerpt": "从湖南和朋友自驾来贵州走了七八个县，本来只是路过镇远，也没查什么旅游攻略之类的，直到沿山路下来过隧道后我马上就被这诗一样的地方吸引了，本无意逗留"
+        }
+      ],
+      "segment_id": "SEG-01"
+    },
+    {
+      "segment_raw": 0,
+      "label": "来源待识别文化体验敏感客",
+      "tags": [
+        "未知客源",
+        "文化体验",
+        "敏感"
+      ],
+      "insight": "以未知客源为主，重点关注文化体验，平均评分 3.7 分，平均情感分 0.31。",
+      "size": 2279,
+      "share": 0.21,
+      "avg_rating": 3.73,
+      "avg_sentiment": 0.313,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "文化体验",
+      "dominant_origins": [
+        {
+          "name": "未知",
+          "value": 1182
+        },
+        {
+          "name": "贵州",
+          "value": 436
+        },
+        {
+          "name": "上海",
+          "value": 94
+        }
+      ],
+      "top_scenics": [
+        {
+          "name": "西江千户苗寨",
+          "value": 604
+        },
+        {
+          "name": "青岩古镇",
+          "value": 567
+        },
+        {
+          "name": "梵净山",
+          "value": 402
+        }
+      ],
+      "sample_reviews": [
+        {
+          "scenic_name": "镇远古城",
+          "city": "黔东南州",
+          "publish_date": "2022-07-09",
+          "rating": 1,
+          "ip_located_name": "nan",
+          "excerpt": "啊！好难过呀，今天第一次来传说中的镇远古城，被坑了精光，到古城的街上一个店名叫“遗失店”里面摸了一条手链，刚戴在手上就断了，结果看标价888元，"
+        },
+        {
+          "scenic_name": "梵净山",
+          "city": "铜仁市",
+          "publish_date": "2022-07-17",
+          "rating": 4,
+          "ip_located_name": "nan",
+          "excerpt": "进景区之后先坐15分钟摆渡车，再坐索道10分钟，索道运行速度很快，所以没有排很久队。如果不坐索道可能要走1-2h，很远，基本上没人走路。下了索道"
+        }
+      ],
+      "segment_id": "SEG-02"
+    },
+    {
+      "segment_raw": 2,
+      "label": "来源待识别山水观光高满意客",
+      "tags": [
+        "未知客源",
+        "山水观光",
+        "高满意"
+      ],
+      "insight": "以未知客源为主，重点关注山水观光，平均评分 4.8 分，平均情感分 2.46。",
+      "size": 416,
+      "share": 0.038,
+      "avg_rating": 4.83,
+      "avg_sentiment": 2.463,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "自然风光",
+      "dominant_origins": [
+        {
+          "name": "未知",
+          "value": 192
+        },
+        {
+          "name": "贵州",
+          "value": 109
+        },
+        {
+          "name": "四川",
+          "value": 14
+        }
+      ],
+      "top_scenics": [
+        {
+          "name": "黄果树瀑布",
+          "value": 100
+        },
+        {
+          "name": "荔波小七孔",
+          "value": 83
+        },
+        {
+          "name": "西江千户苗寨",
+          "value": 72
+        }
+      ],
+      "sample_reviews": [
+        {
+          "scenic_name": "西江千户苗寨",
+          "city": "黔东南州",
+          "publish_date": "2020-08-08",
+          "rating": 4,
+          "ip_located_name": "nan",
+          "excerpt": "🚄🚄抵达苗寨大交通： 1⃣️机场有直达西江的旅游大巴 2⃣️动车到凯里南站，出站有人叫拼车的，约35¥一人 3⃣️自驾的话，车统一停在村外停车场"
+        },
+        {
+          "scenic_name": "荔波小七孔",
+          "city": "黔南州",
+          "publish_date": "2020-10-23",
+          "rating": 5,
+          "ip_located_name": "nan",
+          "excerpt": "交通： 早上做大巴车从贵阳出发约3个多小时到达新荔波车站，然后旁边坐11路公交约40min到达小七孔景区。 住宿： 景区外专门修的旅社，离景区近"
+        }
+      ],
+      "segment_id": "SEG-03"
+    }
+  ],
+  "scatter_points": [
+    {
+      "segment_id": "SEG-01",
+      "label": "来源待识别山水观光高满意客",
+      "size": 8172,
+      "share": 0.752,
+      "avg_rating": 4.99,
+      "avg_sentiment": 1.946,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "自然风光"
+    },
+    {
+      "segment_id": "SEG-02",
+      "label": "来源待识别文化体验敏感客",
+      "size": 2279,
+      "share": 0.21,
+      "avg_rating": 3.73,
+      "avg_sentiment": 0.313,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "文化体验"
+    },
+    {
+      "segment_id": "SEG-03",
+      "label": "来源待识别山水观光高满意客",
+      "size": 416,
+      "share": 0.038,
+      "avg_rating": 4.83,
+      "avg_sentiment": 2.463,
+      "dominant_origin_group": "未知客源",
+      "dominant_theme": "自然风光"
+    }
+  ],
+  "source_region_rank": [
+    {
+      "name": "未知",
+      "value": 5046
+    },
+    {
+      "name": "贵州",
+      "value": 2119
+    },
+    {
+      "name": "广东",
+      "value": 435
+    },
+    {
+      "name": "上海",
+      "value": 400
+    },
+    {
+      "name": "北京",
+      "value": 316
+    },
+    {
+      "name": "四川",
+      "value": 282
+    },
+    {
+      "name": "湖南",
+      "value": 247
+    },
+    {
+      "name": "江苏",
+      "value": 242
+    },
+    {
+      "name": "广西",
+      "value": 174
+    },
+    {
+      "name": "重庆",
+      "value": 169
+    }
+  ],
+  "city_breakdown": [
+    {
+      "city": "安顺市",
+      "review_count": 1998,
+      "source_region_rank": [
+        {
+          "name": "未知",
+          "value": 1091
+        },
+        {
+          "name": "贵州",
+          "value": 370
+        },
+        {
+          "name": "上海",
+          "value": 63
+        },
+        {
+          "name": "北京",
+          "value": 49
+        },
+        {
+          "name": "广东",
+          "value": 48
+        },
+        {
+          "name": "四川",
+          "value": 45
+        },
+        {
+          "name": "天津",
+          "value": 38
+        },
+        {
+          "name": "浙江",
+          "value": 32
+        }
+      ],
+      "segment_distribution": [
+        {
+          "segment_id": "SEG-01",
+          "label": "来源待识别山水观光高满意客",
+          "count": 1652,
+          "share": 0.827,
+          "avg_rating": 4.99,
+          "avg_sentiment": 2.154,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 888
+            },
+            {
+              "name": "贵州",
+              "value": 310
+            },
+            {
+              "name": "上海",
+              "value": 52
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "黄果树瀑布",
+              "value": 1652
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "黄果树瀑布",
+              "publish_date": "2023-07-15",
+              "rating": 5,
+              "excerpt": "建议自己来在这里住一晚，可以下午四五点钟去黄果树，慢慢逛，逛到七点多钟你会发现，大瀑布是你一个人的，包场看瀑布的感觉真的很赞，坐在瀑布对面的长凳"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-02",
+          "label": "来源待识别文化体验敏感客",
+          "count": 246,
+          "share": 0.123,
+          "avg_rating": 3.89,
+          "avg_sentiment": 0.485,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 146
+            },
+            {
+              "name": "贵州",
+              "value": 46
+            },
+            {
+              "name": "江苏",
+              "value": 8
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "黄果树瀑布",
+              "value": 246
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "黄果树瀑布",
+              "publish_date": "2024-04-15",
+              "rating": 3,
+              "excerpt": "黄果树大瀑布，是著名景点，本来满怀期待～但由于淡季，雨水较少，很多地方干涸，又部分地方在维修，所以能看的景色很少，而且一般～但好处，不算太热，而"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-03",
+          "label": "来源待识别山水观光高满意客",
+          "count": 100,
+          "share": 0.05,
+          "avg_rating": 4.85,
+          "avg_sentiment": 2.331,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 57
+            },
+            {
+              "name": "贵州",
+              "value": 14
+            },
+            {
+              "name": "宁夏",
+              "value": 3
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "黄果树瀑布",
+              "value": 100
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "黄果树瀑布",
+              "publish_date": "2021-05-09",
+              "rating": 5,
+              "excerpt": "贵州黄果树瀑布门票在携程上购买后，到了景区拿身份证刷脸入园（身份证只需要出示一次，后面直接刷脸就行了）。 黄果树瀑布有三个景点：陡坡塘、天星桥和"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "贵阳市",
+      "review_count": 1997,
+      "source_region_rank": [
+        {
+          "name": "未知",
+          "value": 924
+        },
+        {
+          "name": "贵州",
+          "value": 359
+        },
+        {
+          "name": "上海",
+          "value": 89
+        },
+        {
+          "name": "广东",
+          "value": 68
+        },
+        {
+          "name": "北京",
+          "value": 66
+        },
+        {
+          "name": "四川",
+          "value": 60
+        },
+        {
+          "name": "江苏",
+          "value": 42
+        },
+        {
+          "name": "天津",
+          "value": 34
+        }
+      ],
+      "segment_distribution": [
+        {
+          "segment_id": "SEG-01",
+          "label": "来源待识别山水观光高满意客",
+          "count": 1366,
+          "share": 0.684,
+          "avg_rating": 4.98,
+          "avg_sentiment": 1.892,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 633
+            },
+            {
+              "name": "贵州",
+              "value": 211
+            },
+            {
+              "name": "上海",
+              "value": 65
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "青岩古镇",
+              "value": 1366
+            }
+          ],
+          "dominant_theme": "文化体验",
+          "sample_reviews": [
+            {
+              "scenic_name": "青岩古镇",
+              "publish_date": "2019-05-04",
+              "rating": 5,
+              "excerpt": "青岩古镇去了n次，但每次都有新发现。每每朋友到这边，总喜欢点名去那，是贵阳非常值得玩的一处景点。上次去遇到一特别萌的小朋友，一个人就撑起了青岩整"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-02",
+          "label": "来源待识别文化体验敏感客",
+          "count": 567,
+          "share": 0.284,
+          "avg_rating": 3.73,
+          "avg_sentiment": 0.526,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 278
+            },
+            {
+              "name": "贵州",
+              "value": 107
+            },
+            {
+              "name": "上海",
+              "value": 24
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "青岩古镇",
+              "value": 567
+            }
+          ],
+          "dominant_theme": "文化体验",
+          "sample_reviews": [
+            {
+              "scenic_name": "青岩古镇",
+              "publish_date": "2024-07-25",
+              "rating": 1,
+              "excerpt": "就想问，不能打0分吗？分别在十多年前和二十多年前到过青岩古镇，建筑真的是古街为主，那时民风淳朴，虽也有商家，但更多当地居民背着背篓卖些玉米粑、猪"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-03",
+          "label": "来源待识别山水观光高满意客",
+          "count": 64,
+          "share": 0.032,
+          "avg_rating": 4.86,
+          "avg_sentiment": 4.03,
+          "dominant_origins": [
+            {
+              "name": "贵州",
+              "value": 41
+            },
+            {
+              "name": "未知",
+              "value": 13
+            },
+            {
+              "name": "四川",
+              "value": 2
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "青岩古镇",
+              "value": 64
+            }
+          ],
+          "dominant_theme": "住宿餐饮",
+          "sample_reviews": [
+            {
+              "scenic_name": "青岩古镇",
+              "publish_date": "2020-06-22",
+              "rating": 5,
+              "excerpt": "我是为寻根来到青岩古镇，我外婆赵瑛（94岁在京去逝）的祖父是此镇出的状元（明请两个朝代近700年云贵地区出的唯一的文状元），这里人杰地灵，古镇有"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "铜仁市",
+      "review_count": 1999,
+      "source_region_rank": [
+        {
+          "name": "贵州",
+          "value": 549
+        },
+        {
+          "name": "未知",
+          "value": 490
+        },
+        {
+          "name": "广东",
+          "value": 141
+        },
+        {
+          "name": "湖南",
+          "value": 121
+        },
+        {
+          "name": "上海",
+          "value": 74
+        },
+        {
+          "name": "江苏",
+          "value": 68
+        },
+        {
+          "name": "北京",
+          "value": 64
+        },
+        {
+          "name": "四川",
+          "value": 55
+        }
+      ],
+      "segment_distribution": [
+        {
+          "segment_id": "SEG-01",
+          "label": "来源待识别山水观光高满意客",
+          "count": 1526,
+          "share": 0.763,
+          "avg_rating": 4.99,
+          "avg_sentiment": 1.564,
+          "dominant_origins": [
+            {
+              "name": "贵州",
+              "value": 436
+            },
+            {
+              "name": "未知",
+              "value": 313
+            },
+            {
+              "name": "广东",
+              "value": 121
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "梵净山",
+              "value": 1526
+            }
+          ],
+          "dominant_theme": "交通组织",
+          "sample_reviews": [
+            {
+              "scenic_name": "梵净山",
+              "publish_date": "2020-04-12",
+              "rating": 5,
+              "excerpt": "梵净山国是家5A 景区，山峰高俊秀丽，常年云雾缭绕，山峦忽隐忽现。主要有老金顶，蘑菇石，红云金顶等景点，体力好的可以不坐缆车，但是一定要坐景区摆"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-02",
+          "label": "来源待识别文化体验敏感客",
+          "count": 402,
+          "share": 0.201,
+          "avg_rating": 3.88,
+          "avg_sentiment": -0.303,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 149
+            },
+            {
+              "name": "贵州",
+              "value": 93
+            },
+            {
+              "name": "湖南",
+              "value": 26
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "梵净山",
+              "value": 402
+            }
+          ],
+          "dominant_theme": "交通组织",
+          "sample_reviews": [
+            {
+              "scenic_name": "梵净山",
+              "publish_date": "2022-07-17",
+              "rating": 4,
+              "excerpt": "进景区之后先坐15分钟摆渡车，再坐索道10分钟，索道运行速度很快，所以没有排很久队。如果不坐索道可能要走1-2h，很远，基本上没人走路。下了索道"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-03",
+          "label": "来源待识别山水观光高满意客",
+          "count": 71,
+          "share": 0.036,
+          "avg_rating": 4.8,
+          "avg_sentiment": 0.946,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 28
+            },
+            {
+              "name": "贵州",
+              "value": 20
+            },
+            {
+              "name": "湖南",
+              "value": 4
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "梵净山",
+              "value": 71
+            }
+          ],
+          "dominant_theme": "交通组织",
+          "sample_reviews": [
+            {
+              "scenic_name": "梵净山",
+              "publish_date": "2019-04-29",
+              "rating": 3,
+              "excerpt": "梵净山旅游注意事项如下： 1、旺季节假日售票大厅排队情况如图1 2、买好票后图2铁栏内为坐景区交通车排队路线 3、从上述2排到黄色山门后的（如图"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "黔东南州",
+      "review_count": 2875,
+      "source_region_rank": [
+        {
+          "name": "未知",
+          "value": 1602
+        },
+        {
+          "name": "贵州",
+          "value": 463
+        },
+        {
+          "name": "上海",
+          "value": 97
+        },
+        {
+          "name": "广东",
+          "value": 95
+        },
+        {
+          "name": "四川",
+          "value": 75
+        },
+        {
+          "name": "江苏",
+          "value": 57
+        },
+        {
+          "name": "北京",
+          "value": 56
+        },
+        {
+          "name": "湖南",
+          "value": 46
+        }
+      ],
+      "segment_distribution": [
+        {
+          "segment_id": "SEG-01",
+          "label": "来源待识别山水观光高满意客",
+          "count": 1899,
+          "share": 0.661,
+          "avg_rating": 4.98,
+          "avg_sentiment": 2.028,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 1043
+            },
+            {
+              "name": "贵州",
+              "value": 290
+            },
+            {
+              "name": "广东",
+              "value": 65
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "西江千户苗寨",
+              "value": 1323
+            },
+            {
+              "name": "镇远古城",
+              "value": 576
+            }
+          ],
+          "dominant_theme": "文化体验",
+          "sample_reviews": [
+            {
+              "scenic_name": "镇远古城",
+              "publish_date": "2019-03-20",
+              "rating": 5,
+              "excerpt": "从湖南和朋友自驾来贵州走了七八个县，本来只是路过镇远，也没查什么旅游攻略之类的，直到沿山路下来过隧道后我马上就被这诗一样的地方吸引了，本无意逗留"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-02",
+          "label": "来源待识别文化体验敏感客",
+          "count": 878,
+          "share": 0.305,
+          "avg_rating": 3.59,
+          "avg_sentiment": 0.327,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 508
+            },
+            {
+              "name": "贵州",
+              "value": 152
+            },
+            {
+              "name": "上海",
+              "value": 33
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "西江千户苗寨",
+              "value": 604
+            },
+            {
+              "name": "镇远古城",
+              "value": 274
+            }
+          ],
+          "dominant_theme": "文化体验",
+          "sample_reviews": [
+            {
+              "scenic_name": "镇远古城",
+              "publish_date": "2022-07-09",
+              "rating": 1,
+              "excerpt": "啊！好难过呀，今天第一次来传说中的镇远古城，被坑了精光，到古城的街上一个店名叫“遗失店”里面摸了一条手链，刚戴在手上就断了，结果看标价888元，"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-03",
+          "label": "来源待识别山水观光高满意客",
+          "count": 98,
+          "share": 0.034,
+          "avg_rating": 4.78,
+          "avg_sentiment": 2.682,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 51
+            },
+            {
+              "name": "贵州",
+              "value": 21
+            },
+            {
+              "name": "四川",
+              "value": 5
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "西江千户苗寨",
+              "value": 72
+            },
+            {
+              "name": "镇远古城",
+              "value": 26
+            }
+          ],
+          "dominant_theme": "文化体验",
+          "sample_reviews": [
+            {
+              "scenic_name": "西江千户苗寨",
+              "publish_date": "2020-08-08",
+              "rating": 4,
+              "excerpt": "🚄🚄抵达苗寨大交通： 1⃣️机场有直达西江的旅游大巴 2⃣️动车到凯里南站，出站有人叫拼车的，约35¥一人 3⃣️自驾的话，车统一停在村外停车场"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "黔南州",
+      "review_count": 1998,
+      "source_region_rank": [
+        {
+          "name": "未知",
+          "value": 939
+        },
+        {
+          "name": "贵州",
+          "value": 378
+        },
+        {
+          "name": "广东",
+          "value": 83
+        },
+        {
+          "name": "北京",
+          "value": 81
+        },
+        {
+          "name": "上海",
+          "value": 77
+        },
+        {
+          "name": "广西",
+          "value": 60
+        },
+        {
+          "name": "四川",
+          "value": 47
+        },
+        {
+          "name": "江苏",
+          "value": 43
+        }
+      ],
+      "segment_distribution": [
+        {
+          "segment_id": "SEG-01",
+          "label": "来源待识别山水观光高满意客",
+          "count": 1729,
+          "share": 0.865,
+          "avg_rating": 4.99,
+          "avg_sentiment": 2.037,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 795
+            },
+            {
+              "name": "贵州",
+              "value": 327
+            },
+            {
+              "name": "北京",
+              "value": 75
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "荔波小七孔",
+              "value": 1729
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "荔波小七孔",
+              "publish_date": "2016-06-10",
+              "rating": 5,
+              "excerpt": "很值得推荐的一个地方，因七孔桥得名，推荐游玩的景色有68级瀑布（大气磅礴的感觉）、水上森林（感觉好像《爱丽丝梦游仙境》）、鸳鸯湖、卧龙谷，时间充"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-02",
+          "label": "来源待识别文化体验敏感客",
+          "count": 186,
+          "share": 0.093,
+          "avg_rating": 3.89,
+          "avg_sentiment": 0.708,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 101
+            },
+            {
+              "name": "贵州",
+              "value": 38
+            },
+            {
+              "name": "上海",
+              "value": 8
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "荔波小七孔",
+              "value": 186
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "荔波小七孔",
+              "publish_date": "2024-07-27",
+              "rating": 2,
+              "excerpt": "总体来说小七孔有点言过其实，我们是由西向东走，核心景点小七孔桥在最后，观光车都是一站一站地往前走没有直达小七孔桥的，所以我们也一站一站地玩，可走"
+            }
+          ]
+        },
+        {
+          "segment_id": "SEG-03",
+          "label": "来源待识别山水观光高满意客",
+          "count": 83,
+          "share": 0.042,
+          "avg_rating": 4.89,
+          "avg_sentiment": 2.452,
+          "dominant_origins": [
+            {
+              "name": "未知",
+              "value": 43
+            },
+            {
+              "name": "贵州",
+              "value": 13
+            },
+            {
+              "name": "辽宁",
+              "value": 4
+            }
+          ],
+          "top_scenics": [
+            {
+              "name": "荔波小七孔",
+              "value": 83
+            }
+          ],
+          "dominant_theme": "自然风光",
+          "sample_reviews": [
+            {
+              "scenic_name": "荔波小七孔",
+              "publish_date": "2020-10-23",
+              "rating": 5,
+              "excerpt": "交通： 早上做大巴车从贵阳出发约3个多小时到达新荔波车站，然后旁边坐11路公交约40min到达小七孔景区。 住宿： 景区外专门修的旅社，离景区近"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

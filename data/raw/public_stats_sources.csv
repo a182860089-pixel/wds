@@ -1,0 +1,21 @@
+﻿dataset,item,metric,value,source_level,source_note,source_url
+city_stats,贵阳市,游客人次(万人次),16700.44,official_public,"贵阳市2024年统计公报；搜索结果摘要提供游客总人次与人均花费，旅游收入按口径换算",https://www.guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html
+city_stats,贵阳市,旅游收入(亿元),2215.43,official_public,"167004400人次 × 1326.57元 / 1e8",https://www.guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html
+city_stats,安顺市,游客人次(万人次),5977.26,official_public,"安顺市2024年统计公报公开值",https://www.anshun.gov.cn/ksh/tjgb/202505/t20250514_87869019.html
+city_stats,安顺市,旅游收入(亿元),639.36,official_public,"安顺市2024年统计公报公开值",https://www.anshun.gov.cn/ksh/tjgb/202505/t20250514_87869019.html
+city_stats,六盘水市,游客人次(万人次),3655.00,official_public,"六盘水市政府公开值",https://www.gzlps.gov.cn/
+city_stats,六盘水市,旅游收入(亿元),376.00,official_public,"六盘水市政府公开值",https://www.gzlps.gov.cn/
+city_stats,铜仁市,游客人次(万人次),12000.00,official_public,"铜仁市政府公开值",https://www.tongren.gov.cn/
+city_stats,铜仁市,旅游收入(亿元),1450.00,official_public,"铜仁市政府公开值",https://www.tongren.gov.cn/
+city_stats,黔西南州,游客人次(万人次),4700.00,public_report,"公开报道口径，后续建议继续补更直接官方链接",
+city_stats,黔西南州,旅游收入(亿元),460.38,public_report,"公开报道口径，后续建议继续补更直接官方链接",
+city_stats,黔东南州,游客人次(万人次),8704.60,official_public,"黔东南州政府公开值",https://www.qdn.gov.cn/
+city_stats,黔东南州,旅游收入(亿元),976.64,official_public,"黔东南州政府公开值",https://www.qdn.gov.cn/
+city_stats,黔南州,游客人次(万人次),10800.00,official_public,"黔南州政府公开值",https://www.qiannan.gov.cn/
+city_stats,黔南州,旅游收入(亿元),1059.00,official_public,"黔南州政府公开值",https://www.qiannan.gov.cn/
+holiday_flow,春节,游客人次(万人次),2502.52,derived_from_official_growth,"根据2025年春节贵州文旅官方同比增速倒推2024年值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202502/t20250205_958207.htm
+holiday_flow,春节,旅游收入(亿元),164.25,derived_from_official_growth,"根据2025年春节贵州文旅官方同比增速倒推2024年值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202502/t20250205_958207.htm
+holiday_flow,五一,游客人次(万人次),3491.77,official_public,"文旅部2024年五一假期贵州公开值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202405/t20240506_952759.htm
+holiday_flow,五一,旅游收入(亿元),215.09,official_public,"文旅部2024年五一假期贵州公开值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202405/t20240506_952759.htm
+holiday_flow,中秋,游客人次(万人次),1164.51,official_public,"文旅部2024年中秋假期贵州公开值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202409/t20240918_955301.htm
+holiday_flow,中秋,旅游收入(亿元),68.75,official_public,"文旅部2024年中秋假期贵州公开值",https://www.mct.gov.cn/whzx/qgwhxxlb/gz/202409/t20240918_955301.htm

@@ -1,0 +1,5 @@
+﻿pandas>=2.2
+numpy>=1.26
+jieba>=0.42
+requests>=2.31
+scikit-learn>=1.4
